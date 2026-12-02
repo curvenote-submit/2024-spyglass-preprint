@@ -212,7 +212,6 @@ project:
       children:
         - file: notebooks/00_HubQuickStart.ipynb
         - file: notebooks/00_Setup.ipynb
-    - file: data-review.md
 site:
   template: article-theme
   options:
